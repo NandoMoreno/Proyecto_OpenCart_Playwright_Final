@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+dist/
+*.lock
+~$*
+**/~$*
+data/outputData.backup.xlsx
+playwright-report/*
+!playwright-report/index.html

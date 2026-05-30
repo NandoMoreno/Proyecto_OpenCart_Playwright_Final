@@ -1,0 +1,32 @@
+{
+  "name": "proyecto-transversal-playwright-opencart",
+  "version": "1.0.0",
+  "description": "Framework E2E con Playwright + TypeScript para OpenCart Demo.",
+  "main": "index.js",
+  "scripts": {
+    "data:init": "tsx src/utils/prepareExcel.ts",
+    "pretest": "npm run data:init",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "opencart",
+    "qa",
+    "sdet"
+  ],
+  "author": "Equipo Calidad y Pruebas de Software",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.44.1",
+    "@types/node": "^20.14.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.5",
+    "xlsx": "^0.18.5"
+  }
+}
